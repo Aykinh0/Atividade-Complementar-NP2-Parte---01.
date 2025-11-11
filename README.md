@@ -11,11 +11,11 @@ def contagem_aluno():
             nome_professor = input("INSIRA O NOME DO PROFESSOR: ")
             nome_disciplina = input("INSIRA O NOME DO DISCIPLINA: ")
             numero_aluno_matriculado = int(input("INSIRA A QUANTIDADE DE ALUNOS A SER MATRICULADO: "))
-
-            for i in range(numero_aluno_matriculado):
+            
+for i in range(numero_aluno_matriculado):
                 print(f"\nCADASTRO DO {i + 1}º ALUNO")
-
-                nome_aluno = input("NOME DO ALUNO: ")
+                
+nome_aluno = input("NOME DO ALUNO: ")
                 nota_p1 = float(input("NOTA DA P1: "))
                 nota_p2 = float(input("NOTA DA P2: "))
                 # calcular média
@@ -25,8 +25,8 @@ def contagem_aluno():
                 else:
                     situacao = "REPROVADO"
 
-                # Armazenar na matriz (lista de listas)
-                dados_aluno = [nome_aluno, nota_p1, nota_p2, media, situacao]
+# Armazenar na matriz (lista de listas)
+dados_aluno = [nome_aluno, nota_p1, nota_p2, media, situacao]
                 alunos.append(dados_aluno)
             while True:
                 print("=" * 80)
@@ -46,7 +46,7 @@ def contagem_aluno():
                         print(f"ALUNOS MATRICULADOS: {numero_aluno_matriculado}")
                         print("-" * 80)
 
-                        for aluno in alunos:
+for aluno in alunos:
                             nome = aluno[0]
                             p1 = aluno[1]
                             p2 = aluno[2]
@@ -67,7 +67,7 @@ def contagem_aluno():
                         print("---ENTRADA NEGADA---".center(80))
                         print("=" * 80)
 
-                except ValueError:
+except ValueError:
                  print("---INSIRA UM NÚMERO VÁLIDO---")
         except ValueError:
           print("---INSIRA OS DADOS CORRETOS---")
